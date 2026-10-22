@@ -2,7 +2,7 @@
 
 ## About Me 
 
-I practice using analytical tools to transform raw information into actionable insights. My academic background in Chemistry helped me develop analytical thinking and problem-solving skills. 
+I practice using analytical tools to transform raw information into actionable insights.  
 
 
 ---
