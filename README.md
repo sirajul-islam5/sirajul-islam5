@@ -21,3 +21,4 @@ I practice using analytical tools to transform raw information into actionable i
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-306998?style=for-the-badge&logo=markdown&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-4A5568?style=for-the-badge&logo=markdown&logoColor=white)
