@@ -2,7 +2,6 @@
 
 I practice using analytical tools to transform raw information into actionable insights.  
 
-
 ---
 
 ## Tools & Tech  
@@ -11,6 +10,7 @@ I practice using analytical tools to transform raw information into actionable i
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-D8C3A5?style=for-the-badge&logo=python&logoColor=29231B)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-4A5568?style=for-the-badge&logo=markdown&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logoColor=white)
