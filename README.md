@@ -14,6 +14,6 @@ I practice using analytical tools to transform raw information into actionable i
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-4A5568?style=for-the-badge&logo=markdown&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-708090?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
 ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
