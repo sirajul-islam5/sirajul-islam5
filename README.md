@@ -1,6 +1,6 @@
 # Hi, I'm Md. Sirajul Islam!  
 
-I practice using analytical tools to transform raw information into actionable insights.  
+I practice using analytical tools to transform raw information into insights.  
 
 ---
 
