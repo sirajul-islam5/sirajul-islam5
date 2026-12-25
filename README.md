@@ -15,6 +15,7 @@ I build and practice using analytical tools to transform raw information into in
 ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-D8C3A5?style=for-the-badge&logo=python&logoColor=29231B)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-536878?style=for-the-badge&logo=powerbi&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=google-sheets&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-243B5A?style=for-the-badge&logo=pandas&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-4A5568?style=for-the-badge&logo=markdown&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power_Query-708090?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
